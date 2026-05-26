@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevMetrics Dashboard - Engineering Analytics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <nav class="sidebar">
+    <div class="logo">📊 DevMetrics</div>
+    <ul>
+      <li class="active">🏠 Overview</li>
+      <li>⚡ DORA Metrics</li>
+      <li>🔍 Code Review</li>
+      <li>📦 Deployments</li>
+      <li>🐛 Quality</li>
+      <li>👥 Team</li>
+      <li>📈 Trends</li>
+    </ul>
+    <div class="period-select">
+      <select><option>Last 30 days</option><option>Last 7 days</option><option>Last 90 days</option></select>
+    </div>
+  </nav>
+  <main class="content">
+    <header>
+      <h1>Engineering Overview</h1>
+      <div class="team-selector"><span class="active">All Teams</span><span>Platform</span><span>Frontend</span><span>Backend</span><span>Mobile</span></div>
+    </header>
+    <div class="dora-grid">
+      <div class="dora-card">
+        <div class="dora-label">Deployment Frequency</div>
+        <div class="dora-value">4.2<span class="unit">/day</span></div>
+        <div class="dora-trend positive">↑ 18% vs last month</div>
+        <div class="dora-grade elite">ELITE</div>
+        <div class="sparkline"><svg viewBox="0 0 100 30"><polyline points="0,25 15,20 30,22 45,15 60,18 75,10 90,8 100,5" fill="none" stroke="#10b981" stroke-width="2"/></svg></div>
+      </div>
+      <div class="dora-card">
+        <div class="dora-label">Lead Time for Changes</div>
+        <div class="dora-value">2.4<span class="unit">hours</span></div>
+        <div class="dora-trend positive">↓ 12% improvement</div>
+        <div class="dora-grade elite">ELITE</div>
+        <div class="sparkline"><svg viewBox="0 0 100 30"><polyline points="0,20 15,22 30,18 45,15 60,12 75,10 90,8 100,6" fill="none" stroke="#10b981" stroke-width="2"/></svg></div>
+      </div>
+      <div class="dora-card">
+        <div class="dora-label">Change Failure Rate</div>
+        <div class="dora-value">3.1<span class="unit">%</span></div>
+        <div class="dora-trend positive">↓ 2.3% improvement</div>
+        <div class="dora-grade high">HIGH</div>
+        <div class="sparkline"><svg viewBox="0 0 100 30"><polyline points="0,10 15,8 30,12 45,15 60,18 75,20 90,22 100,25" fill="none" stroke="#f59e0b" stroke-width="2"/></svg></div>
+      </div>
+      <div class="dora-card">
+        <div class="dora-label">Mean Time to Recovery</div>
+        <div class="dora-value">18<span class="unit">min</span></div>
+        <div class="dora-trend positive">↓ 25% improvement</div>
+        <div class="dora-grade elite">ELITE</div>
+        <div class="sparkline"><svg viewBox="0 0 100 30"><polyline points="0,25 15,20 30,18 45,12 60,10 75,8 90,6 100,5" fill="none" stroke="#10b981" stroke-width="2"/></svg></div>
+      </div>
+    </div>
+    <div class="grid-2col">
+      <div class="card">
+        <h3>PR Review Turnaround</h3>
+        <div class="review-stats">
+          <div class="rs"><span class="rs-val">4.2h</span><span>Avg Review Time</span></div>
+          <div class="rs"><span class="rs-val">89%</span><span>First-Approve Rate</span></div>
+          <div class="rs"><span class="rs-val">2.1</span><span>Avg Reviewers</span></div>
+        </div>
+        <div class="chart-bars">
+          <div class="bar-row"><span>Mon</span><div class="bar"><div style="width:65%;background:#6366f1"></div></div><span>3.8h</span></div>
+          <div class="bar-row"><span>Tue</span><div class="bar"><div style="width:50%;background:#6366f1"></div></div><span>4.2h</span></div>
+          <div class="bar-row"><span>Wed</span><div class="bar"><div style="width:75%;background:#6366f1"></div></div><span>5.1h</span></div>
+          <div class="bar-row"><span>Thu</span><div class="bar"><div style="width:45%;background:#6366f1"></div></div><span>3.2h</span></div>
+          <div class="bar-row"><span>Fri</span><div class="bar"><div style="width:35%;background:#6366f1"></div></div><span>2.8h</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Code Quality Trends</h3>
+        <div class="quality-grid">
+          <div class="qg"><div class="qg-label">Coverage</div><div class="qg-ring"><svg viewBox="0 0 36 36"><path d="M18 2.0845a15.9155 15.9155 0 010 31.831 15.9155 15.9155 0 010-31.831" fill="none" stroke="#30363d" stroke-width="3"/><path d="M18 2.0845a15.9155 15.9155 0 010 31.831 15.9155 15.9155 0 010-31.831" fill="none" stroke="#10b981" stroke-width="3" stroke-dasharray="87, 100"/></svg><span>87%</span></div></div>
+          <div class="qg"><div class="qg-label">Duplication</div><div class="qg-ring"><svg viewBox="0 0 36 36"><path d="M18 2.0845a15.9155 15.9155 0 010 31.831 15.9155 15.9155 0 010-31.831" fill="none" stroke="#30363d" stroke-width="3"/><path d="M18 2.0845a15.9155 15.9155 0 010 31.831 15.9155 15.9155 0 010-31.831" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="12, 100"/></svg><span>3.2%</span></div></div>
+          <div class="qg"><div class="qg-label">Maintainability</div><div class="qg-ring"><svg viewBox="0 0 36 36"><path d="M18 2.0845a15.9155 15.9155 0 010 31.831 15.9155 15.9155 0 010-31.831" fill="none" stroke="#30363d" stroke-width="3"/><path d="M18 2.0845a15.9155 15.9155 0 010 31.831 15.9155 15.9155 0 010-31.831" fill="none" stroke="#6366f1" stroke-width="3" stroke-dasharray="92, 100"/></svg><span>A</span></div></div>
+          <div class="qg"><div class="qg-label">Reliability</div><div class="qg-ring"><svg viewBox="0 0 36 36"><path d="M18 2.0845a15.9155 15.9155 0 010 31.831 15.9155 15.9155 0 010-31.831" fill="none" stroke="#30363d" stroke-width="3"/><path d="M18 2.0845a15.9155 15.9155 0 010 31.831 15.9155 15.9155 0 010-31.831" fill="none" stroke="#10b981" stroke-width="3" stroke-dasharray="95, 100"/></svg><span>A+</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Recent Deployments</h3>
+      <table class="data-table">
+        <thead><tr><th>Time</th><th>Service</th><th>Version</th><th>Author</th><th>Status</th><th>Duration</th></tr></thead>
+        <tbody>
+          <tr><td>2h ago</td><td>api-gateway</td><td>v2.14.3</td><td>@sarah.k</td><td><span class="badge success">Success</span></td><td>4m 12s</td></tr>
+          <tr><td>4h ago</td><td>auth-service</td><td>v1.8.0</td><td>@mike.d</td><td><span class="badge success">Success</span></td><td>3m 45s</td></tr>
+          <tr><td>6h ago</td><td>web-frontend</td><td>v3.22.1</td><td>@alex.w</td><td><span class="badge failed">Failed</span></td><td>2m 18s</td></tr>
+          <tr><td>8h ago</td><td>web-frontend</td><td>v3.22.2</td><td>@alex.w</td><td><span class="badge success">Success</span></td><td>4m 02s</td></tr>
+          <tr><td>12h ago</td><td>data-pipeline</td><td>v1.3.7</td><td>@chen.l</td><td><span class="badge success">Success</span></td><td>8m 30s</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

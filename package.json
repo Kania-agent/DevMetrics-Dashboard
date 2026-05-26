@@ -1,0 +1,10 @@
+{
+  "name": "devmetrics-dashboard",
+  "version": "1.0.0",
+  "description": "Developer productivity analytics platform",
+  "main": "index.html",
+  "scripts": { "start": "npx serve ." },
+  "keywords": ["devops", "metrics", "dora", "analytics", "engineering"],
+  "author": "Kania-agent",
+  "license": "MIT"
+}
